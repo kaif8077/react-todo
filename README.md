@@ -1,16 +1,94 @@
-# React + Vite
+# React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Todo Application built with React and Vite**.
+Users can add tasks, edit them, mark tasks as completed, and delete them. All tasks are stored in **localStorage**, so they remain saved even after refreshing the page.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+* Add new tasks
+* Edit existing tasks
+* Mark tasks as completed
+* Delete tasks
+* Data persistence using localStorage
+* Clean and responsive UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* JavaScript
+* Vite
+* CSS
+* LocalStorage
+
+---
+
+## Installation & Setup
+
+1. Clone the repository
+
+```
+git clone https://github.com/kaif8077/react-todo.git
+```
+
+2. Navigate to the project folder
+
+```
+cd react-todo
+```
+
+3. Install dependencies
+
+```
+npm install
+```
+
+4. Run the development server
+
+```
+npm run dev
+```
+
+5. Open the app in your browser
+
+```
+http://localhost:5173
+```
+
+---
+
+## Project Structure
+
+```
+react-todo
+│
+├── src
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│
+├── public
+├── package.json
+└── README.md
+```
+
+---
+
+## Future Improvements
+
+* Task filtering (All / Completed / Active)
+* Dark mode support
+* Drag and drop task reordering
+* Backend integration for task storage
+
+---
+
+## Author
+
+Mohd Kaif
+
+GitHub: https://github.com/kaif8077
+LinkedIn: https://www.linkedin.com/in/kaif8077/
